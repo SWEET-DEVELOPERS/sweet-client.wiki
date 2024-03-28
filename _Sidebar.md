@@ -15,3 +15,4 @@
 ### 🧯 트러블슈팅
 
 ### 🧐 더 나은 개발을 위한 논의 모음
+* [배포 툴에 대한 논의](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/%EB%B0%B0%ED%8F%AC-%ED%88%B4%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC)
