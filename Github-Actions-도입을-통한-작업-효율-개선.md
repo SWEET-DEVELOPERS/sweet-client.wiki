@@ -47,6 +47,10 @@ Jenkins 등 다른 도구들도 있지만, 가장 간단하고 쉽기 때문에 
     - runs-on : Job을 실행할 환경(러너) 정의
     - steps: 실행할 Job들의 단계들을 포함하고 있다.
 
+### 관련 PR
+[[초기세팅] GitHub Actions 설정](https://github.com/SWEET-DEVELOPERS/sweet-client/pull/4)
+[]()
+
 ---
 ### 참고자료
 [deploy-pr-preview](https://github.com/marketplace/actions/deploy-pr-preview?version=v1.4.6)
