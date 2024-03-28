@@ -22,6 +22,13 @@
 # 3. PR template
 
 # 4. Branch Management
+- Git 브랜치 전략은 Git Flow를 참고하여 팀에 맞게 변경하였습니다.
+    - **main**: 우리가 개발 최종시에 Merge를 하는 곳 ❗️
+    - **develop** : 개발할때 Merge
+    - **hotfix** : QA 시 수정사항 반영
+    - **feature**: 기능을 개발하면서 각자가 사용할 브랜치
+    - **test**: 개인 연습 브랜치
+
 ```  
 1. feat 브랜치를 파고 이슈 번호를 포함한 기능 단위 브랜치 생성 ex)feat/#6-login
 
