@@ -16,7 +16,9 @@
 
 ### 🧐 더 나은 개발을 위한 노력
 * [Layout 과 outlet을 활용해 확장성 개선](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/Layout-%EA%B3%BC-outlet%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%B4-%ED%99%95%EC%9E%A5%EC%84%B1-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
-* [mixin을 활용하여 style 코드 가독성 및 재사용성 개선]()
+* [mixin을 활용하여 style 코드 가독성 및 재사용성 개선](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/mixin%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%98%EC%97%AC-style-%EC%BD%94%EB%93%9C-%EA%B0%80%EB%8F%85%EC%84%B1-%EB%B0%8F-%EC%9E%AC%EC%82%AC%EC%9A%A9%EC%84%B1-%EA%B0%9C%EC%84%A0)
+* [Github Actions 도입을 통한 작업 효율 개선]()
+
 ### 🤔 더 좋은 선택을 위한 논의
 * [배포 툴에 대한 논의](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/%EB%B0%B0%ED%8F%AC-%ED%88%B4%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC)
 * [언어 및 React vs Next.js 논의](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/%EC%96%B8%EC%96%B4%EC%99%80-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%85%BC%EC%9D%98)
