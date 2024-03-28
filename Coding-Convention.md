@@ -7,12 +7,12 @@
 => 이유 : **타스 → 화살표 함수가 제일 적합하다 / 자스는 선언문이 적합( 이유 : 타스 화살표 함수는 재사용 가능성 )**
 ---
 
-**네이밍**
+- **네이밍**
 
-1. 변수: CamelCase
-2. 상수 데이터: UPPER_SNAKE_CASE(예를 들면 키값)
-3. 컴포넌트: PascalCase
-4. 변수는 `var 사용 금지`, 그냥 const ! 안 되면 let
+    - 1. 변수: CamelCase
+    - 2. 상수 데이터: UPPER_SNAKE_CASE(예를 들면 키값)
+    - 3. 컴포넌트: PascalCase
+    - 4. 변수는 `var 사용 금지`, 그냥 const ! 안 되면 let
 
 - `암시적 반환`을 최대한 활용한다 (early return)
 - axios, async await을 이용할 때 try & catch를 이용한다
