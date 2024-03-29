@@ -20,7 +20,7 @@
 * [Github Actions 도입을 통한 작업 효율 개선](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/Github-Actions-%EB%8F%84%EC%9E%85%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9E%91%EC%97%85-%ED%9A%A8%EC%9C%A8-%EA%B0%9C%EC%84%A0)
 
 ### 🤔 더 좋은 선택을 위한 논의
-* [배포 툴에 대한 논의](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/%EB%B0%B0%ED%8F%AC-%ED%88%B4%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC)
+* [배포 툴에 대한 논의](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/%EB%B0%B0%ED%8F%AC-%ED%88%B4%EC%97%90-%EB%8C%80%ED%95%9C-%EB%85%BC%EC%9D%98)
 * [언어 및 React vs Next.js 논의](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/%EC%96%B8%EC%96%B4-%EB%B0%8F-React-vs-Next.js-%EB%85%BC%EC%9D%98)
 * [스타일링 라이브러리 논의](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%85%BC%EC%9D%98)
 * [패키지 매니저 논의(pnpm vs yarn)](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80%EB%A7%A4%EB%8B%88%EC%A0%80-%EB%85%BC%EC%9D%98(pnpm-vs-yarn))
