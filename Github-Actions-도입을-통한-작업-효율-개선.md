@@ -1,7 +1,3 @@
-## 0. 도입 배경
-초기세팅 과정에서 CI/CD 결과를 깃헙 레포에서 확인하고 관리하여 작업 효율을 개선하고자 Github Actions를 도입하게 되었다.<br/>
-Jenkins 등 다른 도구들도 있지만, 가장 간단하고 쉽기 때문에 해당 툴로 진행하였다.
-
 ## 1. 간단 소개
 
 - 깃허브에서 제공하는 CI(Continuous Integration, 지속 통합)/CD(Continuous Deployment, 지속 배포) 플랫폼
