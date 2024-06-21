@@ -13,7 +13,7 @@
 * [노션 활용](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/%EB%85%B8%EC%85%98-%ED%99%9C%EC%9A%A9)
 
 ### 🧯 트러블슈팅
-
+* [🔥 등록된 선물 실시간 업데이트가 안 되는 이슈](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/%F0%9F%94%A5-%EB%93%B1%EB%A1%9D%EB%90%9C-%EC%84%A0%EB%AC%BC-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8%EA%B0%80-%EC%95%88-%EB%90%98%EB%8A%94-%EC%9D%B4%EC%8A%88)
 ### 🧐 더 나은 개발을 위한 노력
 * [Layout 과 outlet을 활용해 확장성 개선](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/Layout-%EA%B3%BC-outlet%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%B4-%ED%99%95%EC%9E%A5%EC%84%B1-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
 * [mixin을 활용하여 style 코드 가독성 및 재사용성 개선](https://github.com/SWEET-DEVELOPERS/sweet-client/wiki/mixin%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%98%EC%97%AC-style-%EC%BD%94%EB%93%9C-%EA%B0%80%EB%8F%85%EC%84%B1-%EB%B0%8F-%EC%9E%AC%EC%82%AC%EC%9A%A9%EC%84%B1-%EA%B0%9C%EC%84%A0)
